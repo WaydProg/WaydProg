@@ -1,28 +1,28 @@
 # WaydProg | Python Backend Developer
 
-Разрабатываю серверную часть веб-сервисов, REST API, интеграции и автоматизацию на Python. Особое внимание уделяю структуре приложения, работе с данными, тестированию и воспроизводимому развёртыванию.
+Пишу серверную часть веб-сервисов на Python: REST API, интеграции и автоматизацию. Работаю с базами данных, пишу тесты и настраиваю развёртывание.
 
 [Портфолио](https://waydprog-portfolio.web.app/) · [Telegram](https://t.me/WaydProg_chanel)
 
 ## Проекты
 
-### Gigkod — маркетплейс IT-фриланса
+### Gigkod, маркетплейс IT-фриланса
 
-Основной проект: серверная часть платформы с авторизацией, ролями пользователей, заказами, чатами и уведомлениями.
+Мой основной проект. Разработал серверную часть платформы: авторизацию, роли пользователей, заказы, чаты и уведомления.
 
-- Асинхронный REST API на FastAPI; PostgreSQL и SQLAlchemy 2.
-- Валидация данных с Pydantic, миграции Alembic, Redis.
-- Docker Compose, Nginx, тесты на pytest и автоматизация проверок через GitHub Actions.
+- Написал асинхронный REST API на FastAPI, работаю с PostgreSQL через SQLAlchemy 2.
+- Проверяю данные через Pydantic, веду миграции в Alembic, использую Redis.
+- Собираю сервисы с Docker Compose, настраиваю Nginx и запускаю тесты pytest через GitHub Actions.
 
 ### Журнал замесов
 
-Клиентский проект с синхронизацией данных через Firebase и локальным хранением в IndexedDB.
+Клиентский проект. Данные синхронизируются через Firebase и хранятся локально в IndexedDB.
 
 ### [VK Music Client](https://github.com/WaydProg/vk-musik-client)
 
 Десктоп-клиент на Python для macOS и Windows.
 
-Подробнее о проектах — в [портфолио](https://waydprog-portfolio.web.app/).
+Подробнее о проектах: [портфолио](https://waydprog-portfolio.web.app/).
 
 ## Технологии
 
@@ -36,7 +36,7 @@
 
 ## Контакты
 
-Открыт к задачам в Python Backend Development.
+Открыт к backend-задачам на Python.
 
 - [Сайт-портфолио](https://waydprog-portfolio.web.app/)
 - [GitHub](https://github.com/WaydProg)
